@@ -1045,7 +1045,7 @@ export default function Home() {
               <p className="text-sm text-gray-400">
                 Developed with ❤️ by{" "}
                 <Link href="/about" className="text-orange-400 hover:text-orange-300 transition-colors">
-                  Gaurav Kumar Yadav
+                  Akhil Kumar
                 </Link>
               </p>
             </div>
@@ -1079,7 +1079,7 @@ export default function Home() {
                 </li>
                 <li>
                   <Link
-                    href="mailto:gauravkumaryadav8953630485@gmail.com"
+                    href="mailto:akhilranjanit7800@gmail.com"
                     className="text-gray-300 hover:text-white transition-colors"
                   >
                     Contact Us
@@ -1096,7 +1096,7 @@ export default function Home() {
               <h4 className="font-bold mb-6 text-lg">Follow Developer</h4>
               <div className="flex space-x-4">
                 <Link
-                  href="https://github.com/Gauravkumaryadav4321"
+                  href="https://github.com/akhil7800"
                   className="text-gray-300 hover:text-white transition-colors"
                 >
                   <span className="sr-only">GitHub</span>
@@ -1109,7 +1109,7 @@ export default function Home() {
                   </svg>
                 </Link>
                 <Link
-                  href="https://www.linkedin.com/in/gaurav-kumar-yadav-30406a236/"
+                  href="https://www.linkedin.com/in/-akhil-kumar/"
                   className="text-gray-300 hover:text-white transition-colors"
                 >
                   <span className="sr-only">LinkedIn</span>
@@ -1118,7 +1118,7 @@ export default function Home() {
                   </svg>
                 </Link>
                 <Link
-                  href="mailto:gauravkumaryadav8953630485@gmail.com"
+                  href="mailto:akhilranjanit7800@gmail.com"
                   className="text-gray-300 hover:text-white transition-colors"
                 >
                   <span className="sr-only">Email</span>
@@ -1135,7 +1135,7 @@ export default function Home() {
             </div>
           </div>
           <div className="mt-12 pt-8 border-t border-gray-800 text-center text-gray-300">
-            <p>© 2025 Apna Food. All rights reserved. Made with ❤️ by Gaurav Kumar Yadav</p>
+            <p>© 2025 Apna Food. All rights reserved. Made with ❤️ by Akhil Kumar </p>
           </div>
         </div>
       </footer>
